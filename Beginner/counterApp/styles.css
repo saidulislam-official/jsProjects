@@ -1,0 +1,30 @@
+body {
+    background-color: black; /* Set body background color to black */
+    color: white; /* Optional: Set text color to white for better visibility */
+}
+
+.counter{
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    text-align: center; 
+    /* border: 1px solid sandybrown;  */
+    padding: 20px; 
+}
+.counter > div {
+    margin: 10px 0; 
+}
+
+#countable{
+    font-size: 50px;
+    color: red;
+
+}
+
+.btnGroup button{
+    font-size: 16px;
+    padding: 16px;
+    border-radius: 5px;
+    border-color: red;
+    background-color: beige;
+}
